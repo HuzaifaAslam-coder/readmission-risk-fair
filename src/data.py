@@ -23,7 +23,7 @@ SENSITIVE_COLS = ["race", "gender", "age_group"]
 def load_raw() -> pd.DataFrame:
     """Use a local CSV if present, otherwise download from the UCI repository."""
     if RAW_CSV.exists():
-        return pd.read_csv(RAW_CSV)
+        return pd.read_csv(RAW_CSV, low_memory=False)
 
     from ucimlrepo import fetch_ucirepo
 

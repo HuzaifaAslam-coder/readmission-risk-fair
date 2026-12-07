@@ -1,0 +1,6 @@
+,value
+ROC-AUC,0.6742
+PR-AUC,0.2371
+Brier,0.0954
+Recall@top20%,0.3944
+Precision@top20%,0.2305

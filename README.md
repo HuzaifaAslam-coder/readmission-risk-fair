@@ -2,7 +2,7 @@
 
 Predicting 30-day hospital readmission for diabetic patients, then auditing the model for fairness across race, gender and age, and documenting it in a model card.
 
-> Work in progress. Day 1 of 4: data cleaning and EDA.
+> Work in progress. Day 3 of 4: fairness audit.
 
 ## Why
 Readmission risk scores are used to target discharge support. If a score works worse for some groups, those patients get less help. This project measures that gap and reports it openly.
@@ -29,7 +29,11 @@ jupyter notebook notebooks/01_data_eda.ipynb
 ## Structure
 ```
 src/data.py              cleaning rules, shared by all notebooks
+src/features.py          feature lists and patient-level split
 notebooks/01_data_eda.ipynb
+notebooks/02_baseline_models.ipynb
+notebooks/03_fairness_audit.ipynb
+reports/                 metrics and predictions used by the audit
 reports/figures/         saved charts
 ```
 
